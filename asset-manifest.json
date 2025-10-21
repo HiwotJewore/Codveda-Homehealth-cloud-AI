@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/codveda-healthcare-portfolio/static/css/main.6d758fc4.css",
+    "main.js": "/codveda-healthcare-portfolio/static/js/main.e5d59eac.js",
+    "static/js/453.64f669a8.chunk.js": "/codveda-healthcare-portfolio/static/js/453.64f669a8.chunk.js",
+    "index.html": "/codveda-healthcare-portfolio/index.html",
+    "main.6d758fc4.css.map": "/codveda-healthcare-portfolio/static/css/main.6d758fc4.css.map",
+    "main.e5d59eac.js.map": "/codveda-healthcare-portfolio/static/js/main.e5d59eac.js.map",
+    "453.64f669a8.chunk.js.map": "/codveda-healthcare-portfolio/static/js/453.64f669a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d758fc4.css",
+    "static/js/main.e5d59eac.js"
+  ]
+}
